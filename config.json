@@ -1,0 +1,8 @@
+{
+  "uiColor": "blue",
+  "logPath": "logs/goapt.log",
+  "logLevel": "info",
+  "debugUI": false,
+  "defaultStateConfigs": "configs/default_states.json",
+  "customStateConfigs": "configs/custom_states.json"
+}
